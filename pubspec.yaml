@@ -1,0 +1,27 @@
+name: my_flashlight_plugin
+description: Flutter plugin for the Android camera torch with safe fallbacks.
+version: 1.0.0
+repository: https://github.com/paylinocka-crypto/my_flashlight_plugin
+publish_to: none
+
+environment:
+  sdk: ^3.13.3
+  flutter: '>=3.47.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.my_flashlight_plugin
+        pluginClass: MyFlashlightPlugin
+      ios:
+        pluginClass: MyFlashlightPlugin
